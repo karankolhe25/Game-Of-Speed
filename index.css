@@ -1,0 +1,11 @@
+
+.game-card {
+    max-width: 400px;
+    margin: auto;
+    border-radius: 15px;
+}
+
+#clickBtn:disabled {
+    background-color: gray !important;
+    border-color: gray !important;
+}
